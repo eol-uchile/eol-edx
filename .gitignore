@@ -11,6 +11,15 @@ env/build/openedx/*
 env/build/openedx/requirements/private-sample.txt
 env/build/openedx/themes/README
 
+!env/build/openedx/settings/
+env/build/openedx/settings/*
+!env/build/openedx/settings/lms/
+env/build/openedx/settings/lms/*
+!env/build/openedx/settings/lms/eol.py
+!env/build/openedx/settings/cms/
+env/build/openedx/settings/cms/*
+!env/build/openedx/settings/cms/eol.py
+
 data/
 config.yml
 .venv/
